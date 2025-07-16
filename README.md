@@ -1,19 +1,19 @@
 <h1 align="center">Hi 👋, I'm AsHim Shrestha</h1>
 <h3 align="center">A Full Stack Developer</h3>
 
-<img align="right" alt="Coding" width="400" src="https://images.squarespace-cdn.com/content/v1/5769fc401b631bab1addb2ab/1541580611624-TE64QGKRJG8SWAIUS7NS/coding-freak.gif"> 
+<img align="right" alt="Coding" width="400" src="assets/coding.gif">
+
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=shresthashim&label=Profile%20views&color=0e75b6&style=flat" alt="shresthashim" /> </p>
 
 <p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
 
 - 🌱 I’m working on a **NextJS** Project and diving into **DSA**.
-  
-- 🌱 I’m currently pursuing **Bachelor's In Computer Engineering.** 
+- 🌱 I’m currently pursuing **Bachelor's In Computer Engineering.**
 
 - 📫 How to reach me **ashim@ashims.com.np**
 
 - ⚡ Turning thoughts into code, one algorithm at a time. 💻
-  
+
 <h3 align="left">🌐 Connect with me:</h3>
 <p align="left">
 <a href="https://linkedin.com/in/shresthashim/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ashim-shrestha-a34081275/" height="30" width="40" /></a>
@@ -55,7 +55,6 @@
   <a href="https://www.framer.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/framer/framer-icon.svg" alt="framer" width="40" height="40"/></a>
   <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/></a>
 </p>
-
 
 <div align="left">
   <h2>📊 GitHub Stats</h2>
