@@ -9,7 +9,7 @@
 
 # AsHim Shrestha
 
-I'm a software engineer in Pokhara, Nepal. I build Android apps, web apps and AI workflows, and I'm working on a bachelor's in computer engineering.
+I'm a software engineer from Pokhara, Nepal, currently working at DataInsight LLC. I build web apps, Android apps and AI workflows, and I'm pursuing a bachelor's in computer engineering.
 
 <a href="https://linkedin.com/in/shresthashim/"><img src="assets/links/linkedin.svg" width="124" alt="LinkedIn"></a>
 <a href="https://fb.com/shresthashim"><img src="assets/links/facebook.svg" width="128" alt="Facebook"></a>
