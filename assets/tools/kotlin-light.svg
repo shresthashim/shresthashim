@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 76 92" width="76" height="92">
+<style>@media (prefers-reduced-motion: no-preference) { #g-band { animation: g 9s 0.73s ease-in-out infinite backwards } }
+@keyframes g { from { transform: translateX(0) } 14%, to { transform: translateX(130px) } }</style><linearGradient id="g-fill"><stop stop-color="#FFFFFF" stop-opacity="0"/><stop offset=".5" stop-color="#FFFFFF" stop-opacity="0.95"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+<clipPath id="g-clip"><rect x="11" y="4" width="54" height="54" rx="14"/></clipPath>
+<rect x="11" y="4" width="54" height="54" rx="14" fill="#EEF3FA"/>
+<g clip-path="url(#g-clip)"><path id="g-band" d="M-34 4h30l-14 54h-30z" fill="url(#g-fill)"/></g>
+<rect x="11.5" y="4.5" width="53" height="53" rx="13.5" fill="none" stroke="#C9D6E8"/>
+<svg x="24" y="17" width="28" height="28" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"><defs>
+    <linearGradient id="a" x1="500.003" x2="-.097" y1="579.106" y2="1079.206" gradientTransform="translate(15.534 -96.774) scale(.1939)" gradientUnits="userSpaceOnUse">
+      <stop offset=".003" stop-color="#e44857"/>
+      <stop offset=".469" stop-color="#c711e1"/>
+      <stop offset="1" stop-color="#7f52ff"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#a)" d="M112.484 112.484H15.516V15.516h96.968L64 64Zm0 0"/>
+</svg>
+<text x="38" y="76" text-anchor="middle" font-family='-apple-system, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif' font-size="12" fill="#1D2D45">Kotlin</text>
+</svg>
