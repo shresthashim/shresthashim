@@ -1,18 +1,18 @@
+<!-- ridge:start -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ridge-dark.svg">
+  <img src="assets/ridge-light.svg" width="100%" alt="Three mountain ridges reflected in a lake, drawn from three years of GitHub contributions. The front ridge is the last year: 1,051 contributions, with 8 weeks of 20 or more.">
+</picture>
+
+<sub>These mountains are my last three years on GitHub, one point per week. The front ridge is the latest: 1,051 contributions. Peaks catch the light in weeks with 20 or more.</sub>
+<!-- ridge:end -->
+
 # AsHim Shrestha
 
 Software engineer from Pokhara, Nepal, currently pursuing a bachelor's in computer engineering.
 
 <img src="assets/icons/linkedin.svg" width="16" height="16" align="texttop" alt="">&nbsp;[LinkedIn](https://linkedin.com/in/shresthashim/) &ensp;
 <img src="assets/icons/facebook.svg" width="16" height="16" align="texttop" alt="">&nbsp;[Facebook](https://fb.com/shresthashim)
-
-<!-- ridge:start -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/ridge-dark.svg">
-  <img src="assets/ridge-light.svg" width="100%" alt="Mountain ridge drawn from 1,031 GitHub contributions over the last year, one point per week. 8 weeks reach the pink snowline of 20 or more.">
-</picture>
-
-<sub>My last year on GitHub: 1,031 contributions, one point per week. Pink peaks are weeks with 20 or more.</sub>
-<!-- ridge:end -->
 
 ### Tools I work with
 
