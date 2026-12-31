@@ -1,10 +1,10 @@
 <!-- ridge:start -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/ridge-dark.svg">
-  <img src="assets/ridge-light.svg" width="100%" alt="Three mountain ridges reflected in a lake, drawn from three years of GitHub contributions. The front ridge is the last year: 1,053 contributions, with 8 weeks of 20 or more.">
+  <img src="assets/ridge-light.svg" width="100%" alt="Three mountain ridges reflected in a lake, drawn from three years of GitHub contributions. The front ridge is the last year: 1,054 contributions, with 8 weeks of 20 or more.">
 </picture>
 
-<sub>These mountains are my last three years on GitHub, one point per week. The front ridge is the latest: 1,053 contributions. Peaks catch the light in weeks with 20 or more.</sub>
+<sub>These mountains are my last three years on GitHub, one point per week. The front ridge is the latest: 1,054 contributions. Peaks catch the light in weeks with 20 or more.</sub>
 <!-- ridge:end -->
 
 # AsHim Shrestha
