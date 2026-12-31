@@ -21,16 +21,16 @@ ROOT = Path(__file__).resolve().parent.parent
 USER = os.environ.get("GITHUB_USER", "shresthashim")
 YEARS = 3
 SNOWLINE = 20
-WIDTH, HEIGHT = 840, 430
-SHORE = 300          # where the land meets the lake
-RISE = 196           # height of the busiest possible week
-LIFT = (0, 44, 80)   # how far each older ridge sits above the shore
+WIDTH, HEIGHT = 840, 322
+SHORE = 225          # where the land meets the lake
+RISE = 147           # height of the busiest possible week
+LIFT = (0, 33, 60)   # how far each older ridge sits above the shore
 
 THEMES = {
     # Sunrise
     "light": dict(
         sky=("#8FB4DC", "#D9D3E4", "#FFD9C2"), orb="#FFF6E3", glow="#FFE3B0", glow_opacity=.95,
-        orb_at=(330, 104, 23),
+        orb_at=(330, 74, 20),
         ridges=(("#7088A8", "#4A6080"), ("#94A8C6", "#8197B8"), ("#B9C3DA", "#ADB9D3")),
         caps=(("#FFD3C2", "#EE9A90"), ("#FBD0C8", "#EDB6B4"), ("#F8D9D6", "#EFC9CA")),
         water=("#C9CFE3", "#6F8FB5"), mist="#FFF3EC", ripple="#FFFFFF", boat="#2E3F58",
@@ -38,7 +38,7 @@ THEMES = {
     # Moonlight
     "dark": dict(
         sky=("#070D22", "#16234A", "#3E4C80"), orb="#F4F1E6", glow="#A9BCF0", glow_opacity=.55,
-        orb_at=(330, 84, 19),
+        orb_at=(330, 60, 17),
         ridges=(("#2C3D66", "#182444"), ("#34477A", "#2B3C69"), ("#41548A", "#394B7E")),
         caps=(("#EAF1FF", "#9FB6E6"), ("#B4C6EE", "#8DA3D6"), ("#8FA4D8", "#7D92C8")),
         water=("#2B3A6A", "#0A1330"), mist="#A9BBEA", ripple="#CFDCFF", boat="#050A1A",
@@ -100,7 +100,7 @@ class Ridge:
         for i, (x, _) in enumerate(self.points):
             edge.append(f"L{x:.1f} {snow:.1f}")
             if i + 1 < len(weeks) and max(weeks[i][1], weeks[i + 1][1]) >= SNOWLINE:
-                edge.append(f"L{x + self.step * rng.uniform(.3, .7):.1f} {snow + rng.uniform(6, 21):.1f}")
+                edge.append(f"L{x + self.step * rng.uniform(.3, .7):.1f} {snow + rng.uniform(5, 16):.1f}")
         self.snow = f"M-12 -20V{snow:.1f}" + "".join(edge) + f"H{WIDTH + 12}V-20z"
 
     def faces(self):
@@ -159,7 +159,7 @@ def draw(years, theme):
             f'<g clip-path="url(#s{n})"><g clip-path="url(#dawn)">'
             f'<use href="#f{n}" style="--w:{cap};--e:{cap_shade}"/></g></g></g></g>')
         if n:
-            y = ridges[n - 1].base - 34
+            y = ridges[n - 1].base - 26
             land.append(f'<g class="mist m{n}"><ellipse cx="{230 if n == 1 else 560}" cy="{y}" rx="330" ry="30"/>'
                         f'<ellipse cx="{690 if n == 1 else 90}" cy="{y + 12}" rx="280" ry="24"/></g>')
         mirror.append(f'<path fill="{lit}" d="{ridge.outline}"/><g clip-path="url(#r{n})">'
@@ -169,14 +169,15 @@ def draw(years, theme):
     if theme["stars"]:
         groups = [[], [], []]
         for i in range(84):
-            x, y = rng.uniform(6, WIDTH - 6), 200 * rng.random() ** 1.5 + 6
+            x, y = rng.uniform(6, WIDTH - 6), 150 * rng.random() ** 1.5 + 6
             if math.hypot(x - theme["orb_at"][0], y - theme["orb_at"][1]) > 44:
                 groups[i % 3].append(f'<circle cx="{x:.0f}" cy="{y:.0f}" r="{rng.choice((.7, .9, 1.3))}"/>')
         stars = "".join(f'<g class="stars t{i}">{"".join(g)}</g>' for i, g in enumerate(groups))
 
     # The reflection is cut into bands that sway out of step, like slow water.
+    # A still copy sits underneath, so no seams show between them.
     bands, top = [], SHORE
-    for i, size in enumerate((7, 9, 12, 15, 19, 24, 44)):
+    for i, size in enumerate((5, 7, 9, 11, 14, 18, 36)):
         defs.append(f'<clipPath id="b{i}"><path d="M-20 {top}H{WIDTH + 20}V{top + size + .5}H-20z"/></clipPath>')
         bands.append(f'<g clip-path="url(#b{i})"><use href="#mirror" class="sway" '
                      f'style="--d:{1.2 + i * .75:.2f}px;animation-delay:{-i * 1.3:.1f}s"/></g>')
@@ -185,13 +186,13 @@ def draw(years, theme):
     ripples = []
     for i in range(26):
         depth = rng.random() ** .8
-        y, length = SHORE + 6 + depth * 116, 14 + depth * 60
+        y, length = SHORE + 6 + depth * 84, 14 + depth * 60
         x = rng.uniform(0, WIDTH - length)
         ripples.append(f'<path class="rip q{i % 4}" d="M{x:.0f} {y:.0f}h{length:.0f}" '
                        f'stroke-width="{.7 + depth:.1f}"/>')
     ox, oy, radius = theme["orb_at"]
     glints = "".join(
-        f'<path class="rip q{i % 4}" d="M{ox - w / 2 + rng.uniform(-5, 5):.0f} {SHORE + 8 + i * 9}h{w}" '
+        f'<path class="rip q{i % 4}" d="M{ox - w / 2 + rng.uniform(-5, 5):.0f} {SHORE + 6 + i * 7}h{w}" '
         f'stroke="{theme["orb"]}" stroke-width="2.2"/>'
         for i, w in enumerate((10, 22, 16, 30, 20, 38, 26, 44, 30, 40, 24, 32)))
 
@@ -201,7 +202,7 @@ def draw(years, theme):
         x = i * ridges[0].step
         if (i and start.month != weeks[i - 1][0].month and start.month % 3 == 1
                 and x - last_x > 90 and 8 < x < WIDTH - 50):
-            labels.append(f'<text x="{x:.0f}" y="{HEIGHT - 14}">{start:%b}</text>')
+            labels.append(f'<text x="{x:.0f}" y="{HEIGHT - 11}">{start:%b}</text>')
             last_x = x
 
     # Cubic falloff, so the glow has no visible rim.
@@ -259,14 +260,14 @@ text {{ font: 15px -apple-system, "Segoe UI", "Noto Sans", Helvetica, Arial, san
 <path fill="url(#sky)" d="M0 0H{WIDTH}V{SHORE}H0z"/>
 {stars}
 <g clip-path="url(#above)">
-<g id="orb"><circle cx="{ox}" cy="{oy}" r="330" fill="url(#glow)"/><circle cx="{ox}" cy="{oy}" r="{radius}" fill="{theme['orb']}"/></g>
+<g id="orb"><circle cx="{ox}" cy="{oy}" r="290" fill="url(#glow)"/><circle cx="{ox}" cy="{oy}" r="{radius}" fill="{theme['orb']}"/></g>
 {"".join(land)}
 </g>
 <path fill="url(#water)" d="M0 {SHORE}H{WIDTH}V{HEIGHT}H0z"/>
-<g id="lake">{"".join(bands)}
+<g id="lake"><use href="#mirror"/>{"".join(bands)}
 <path fill="url(#depth)" d="M0 {SHORE}H{WIDTH}V{HEIGHT}H0z"/>
 {"".join(ripples)}{glints}</g>
-<g id="boat"><g id="hull" fill="{theme['boat']}"><path d="M560 352q26 11 62 0l-7 9q-23 5-46 0z"/><path d="M596 354l1-13q3-4 6 0l2 13z"/><circle cx="600" cy="336" r="3.4"/><path d="M604 343l17 17" stroke="{theme['boat']}" stroke-width="1.5"/></g></g>
+<g transform="translate(0 -88)"><g id="boat"><g id="hull" fill="{theme['boat']}"><path d="M560 352q26 11 62 0l-7 9q-23 5-46 0z"/><path d="M596 354l1-13q3-4 6 0l2 13z"/><circle cx="600" cy="336" r="3.4"/><path d="M604 343l17 17" stroke="{theme['boat']}" stroke-width="1.5"/></g></g></g>
 {"".join(labels)}
 </g>
 </svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 76 84" width="76" height="84">
+<style>:root { --tile:#EEF3FA;--edge:#C9D6E8;--ink:#1D2D45;--glint:#FFFFFF;--glint_opacity:0.95; } .dark { display: none } @media (prefers-color-scheme: dark) { :root { --tile:#16213F;--edge:#2B3B6B;--ink:#EEF3FF;--glint:#AFC3FF;--glint_opacity:0.22; } .dark { display: inline } .light { display: none } }
+@media (prefers-reduced-motion: no-preference) { #g-band { animation: g 9s 1.83s ease-in-out infinite backwards } }
+@keyframes g { from { transform: translateX(0) } 14%, to { transform: translateX(150px) } }</style><linearGradient id="g-fill"><stop stop-color="var(--glint)" stop-opacity="0"/><stop offset=".5" stop-color="var(--glint)" stop-opacity="var(--glint_opacity)"/><stop offset="1" stop-color="var(--glint)" stop-opacity="0"/></linearGradient>
+<clipPath id="g-clip"><rect x="2" y="2" width="72" height="76" rx="14"/></clipPath>
+<rect x="2" y="2" width="72" height="76" rx="14" fill="var(--tile)"/>
+<g clip-path="url(#g-clip)"><path id="g-band" d="M-44 2h32l-18 76h-32z" fill="url(#g-fill)"/></g>
+<rect x="2.5" y="2.5" width="71" height="75" rx="13.5" fill="none" stroke="var(--edge)"/>
+<svg class="light" x="24" y="15" width="28" height="28" fill="#1C3C3C" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M5 19H10A5 5 0 115 14ZM19 14A5 5 0 1114 19H19ZM10 5A5 5 0 105 10V5ZM19 5V10A5 5 0 1014 5Z"/></svg><svg class="dark" x="24" y="15" width="28" height="28" fill="#B9DCD3" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M5 19H10A5 5 0 115 14ZM19 14A5 5 0 1114 19H19ZM10 5A5 5 0 105 10V5ZM19 5V10A5 5 0 1014 5Z"/></svg>
+<text x="38" y="64" text-anchor="middle" font-family='-apple-system, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif' font-size="11" fill="var(--ink)">LangGraph</text>
+</svg>
